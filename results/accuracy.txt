@@ -1,0 +1,2 @@
+n=500 TP=20 FP=0 TN=480 FN=0
+forecast_within_10pct=87.40% FPR=0.00%

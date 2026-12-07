@@ -1,0 +1,18 @@
+# Материалы двух прогонов, использованных в отчёте
+/results/**
+!/results/accuracy.txt
+!/results/locust_stats.csv
+!/results/20261207T131329Z-500/
+!/results/20261207T132402Z-100/
+!/results/20261207T131329Z-500/report.txt
+!/results/20261207T131329Z-500/hpa.log
+!/results/20261207T131329Z-500/replicas.json
+!/results/20261207T131329Z-500/anomalies.json
+!/results/20261207T131329Z-500/availability.log
+!/results/20261207T132402Z-100/report.txt
+!/results/20261207T132402Z-100/availability.log
+.idea/
+.venv/
+__pycache__/
+*.exe
+/telemetry

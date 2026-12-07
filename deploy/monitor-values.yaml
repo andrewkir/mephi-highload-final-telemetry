@@ -1,0 +1,22 @@
+grafana:
+  sidecar:
+    dashboards:
+      searchNamespace: ALL
+prometheus:
+  prometheusSpec:
+    evaluationInterval: 10s
+    retention: 6h
+    serviceMonitorNamespaceSelector: {}
+    ruleNamespaceSelector: {}
+alertmanager:
+  config:
+    global:
+      resolve_timeout: 1m
+    route:
+      receiver: lab
+      group_wait: 5s
+      group_interval: 30s
+      repeat_interval: 1h
+    receivers:
+      - name: lab
+      - name: "null"

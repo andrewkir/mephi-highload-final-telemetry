@@ -1,0 +1,10 @@
+Requests      [total, rate, throughput]         6000, 100.01, 97.83
+Duration      [total, attack, wait]             1m0s, 59.992s, 317.011ms
+Latencies     [min, mean, 50, 90, 95, 99, max]  1.163ms, 100.464ms, 4.253ms, 142.59ms, 485.201ms, 3.001s, 3.009s
+Bytes In      [total, mean]                     1098214, 183.04
+Bytes Out     [total, mean]                     322868, 53.81
+Success       [ratio]                           98.33%
+Status Codes  [code:count]                      0:91  200:5900  502:9  
+Error Set:
+502 Bad Gateway
+Post "http://telemetry.test/ingest": context deadline exceeded (Client.Timeout exceeded while awaiting headers)

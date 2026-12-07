@@ -1,0 +1,25 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: telemetry
+  labels: {release: monitor}
+spec:
+  selector:
+    matchLabels: {app: telemetry}
+  endpoints:
+    - {port: http, path: /metrics, interval: 5s}
+---
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: telemetry
+  labels: {release: monitor}
+spec:
+  groups:
+    - name: telemetry.rules
+      rules:
+        - alert: FrequentRPSAnomalies
+          expr: sum(increase(telemetry_anomalies_total[1m])) > 5
+          labels: {severity: warning}
+          annotations:
+            summary: Более пяти аномалий RPS за минуту

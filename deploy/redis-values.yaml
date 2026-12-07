@@ -1,0 +1,20 @@
+architecture: standalone
+auth:
+  enabled: false
+global:
+  security:
+    allowInsecureImages: true
+image:
+  registry: docker.io
+  repository: bitnamilegacy/redis
+  tag: 8.2.1-debian-12-r0
+commonConfiguration: |
+  maxmemory 96mb
+  maxmemory-policy volatile-lru
+master:
+  kind: Deployment
+  persistence:
+    enabled: false
+  resources:
+    requests: {cpu: 100m, memory: 128Mi}
+    limits: {cpu: "1", memory: 192Mi}

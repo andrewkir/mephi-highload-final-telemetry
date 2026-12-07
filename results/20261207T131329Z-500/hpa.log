@@ -1,0 +1,10 @@
+NAME        REFERENCE              TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+telemetry   Deployment/telemetry   cpu: 2%/70%   2         5         2          72m
+telemetry   Deployment/telemetry   cpu: 47%/70%   2         5         2          73m
+telemetry   Deployment/telemetry   cpu: 101%/70%   2         5         2          74m
+telemetry   Deployment/telemetry   cpu: 101%/70%   2         5         3          74m
+telemetry   Deployment/telemetry   cpu: 89%/70%    2         5         3          75m
+telemetry   Deployment/telemetry   cpu: 89%/70%    2         5         3          76m
+telemetry   Deployment/telemetry   cpu: 89%/70%    2         5         4          76m
+telemetry   Deployment/telemetry   cpu: 82%/70%    2         5         4          77m
+telemetry   Deployment/telemetry   cpu: 60%/70%    2         5         4          78m
